@@ -1,0 +1,10 @@
+# Local raw archive cache (do not commit or deploy)
+_raw/
+
+# macOS metadata
+.DS_Store
+*/.DS_Store
+**/.DS_Store
+
+# Local zip archives
+*.zip
